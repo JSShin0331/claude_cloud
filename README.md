@@ -15,6 +15,8 @@ Claude Code 클라우드 세션은 **일회용 컨테이너**에서 돌아갑니
 
 ## 빠른 시작
 
+> git을 처음 쓴다면 [설치 안내](docs/git-guide.md#4-설치--내-컴퓨터에-준비하기-아주-쉽게)부터 보세요. 브라우저로만 쓸 거면 설치할 게 없습니다.
+
 ```bash
 # 1. 내 PC로 가져오기
 git clone https://github.com/JSShin0331/claude_cloud.git
