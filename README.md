@@ -33,13 +33,15 @@ git push -u origin feature/my-work
 
 ## 문서
 
-- [docs/git-guide.md](docs/git-guide.md) — 이 저장소 활용법 전체 가이드 (작업 흐름, 브랜치 규칙, 명령어, 문제 해결)
+- [docs/git-guide.md](docs/git-guide.md) — 이 저장소 활용법 전체 가이드 (설치, 작업 흐름, 브랜치 규칙, 명령어, 문제 해결)
+- [CLAUDE.md](CLAUDE.md) — Claude에게 적용되는 규칙. 설명 방식이 마음에 안 들면 여기를 고치세요
 
 ## 구조
 
 ```
 claude_cloud/
 ├── README.md          # 지금 보는 문서
+├── CLAUDE.md          # Claude가 매번 읽는 규칙 (설명 방식, 작업 방식)
 ├── .gitignore         # 커밋에서 제외할 파일 규칙
 └── docs/
     └── git-guide.md   # 상세 활용 가이드
